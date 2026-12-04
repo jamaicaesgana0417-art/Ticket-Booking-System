@@ -5,7 +5,6 @@ public class VipSeat extends Seat {
     public VipSeat(String seatNumber, boolean windowSeat) {
         super(seatNumber, "VIP", windowSeat);
     }
-
     @Override
     public double getPrice() {
         return FARE + (isWindowSeat() ? WINDOW_ADD_ON : 0.00);

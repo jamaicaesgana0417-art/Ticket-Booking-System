@@ -111,6 +111,7 @@ public class BookingApp {
         System.out.println("Passenger: Group / Walk-in Passenger");
         System.out.println("Flight: " + FLIGHT_NO + " | " + ROUTE);
         System.out.println("Travel date: " + FLIGHT_DATE);
+        System.out.println("________________________________________________");
         for (Seat seat : selectedSeats) {
         
         Bookable bookingAction = seat;
@@ -120,8 +121,10 @@ public class BookingApp {
                 total += seat.getPrice();
             }
         }
+        System.out.println("______________________________________________");
         System.out.printf("TOTAL: PHP %,10.2f%n", total);
         System.out.println("Booking completed. Selected seats are now Booked."); }
+        System.out.println("______________________________________________");
 
     private static void cancelBooking() {
         System.out.print("\nEnter booked seat number to cancel: ");
