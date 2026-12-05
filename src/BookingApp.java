@@ -125,7 +125,7 @@ public class BookingApp {
         System.out.printf("TOTAL: PHP %,10.2f%n", total);
         System.out.println("Booking completed. Selected seats are now Booked.");
         System.out.println("==============================================");
-
+    }
     private static void cancelBooking() {
         System.out.print("\nEnter booked seat number to cancel: ");
         String seatNumber = input.nextLine().trim().toUpperCase();
