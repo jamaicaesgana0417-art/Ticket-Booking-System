@@ -3,11 +3,11 @@ import java.util.List;
 import java.util.Scanner;
 
 public class BookingApp {
-    private static final String AIRLINE = "SkyWays Air";
-    private static final String FLIGHT_NO = "SW 204";
+    private static final String AIRLINE = "Philippine Airlines";
+    private static final String FLIGHT_NO = "PA 204";
     private static final String ROUTE = "Cebu (CEB) -> Manila (MNL)";
-    private static final String FLIGHT_DATE = "December 18, 2026";
-    private static final String DEPARTURE = "9:30 AM";
+    private static final String FLIGHT_DATE = "December 14, 2026";
+    private static final String DEPARTURE = "7:30 AM";
 
     private static final Seat[] seats = {
         new RegularSeat("A1", true),
