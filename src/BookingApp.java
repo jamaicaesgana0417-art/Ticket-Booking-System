@@ -59,7 +59,7 @@ public class BookingApp {
 
     private static void printHeader() {
         System.out.println("\n==============================================");
-        System.out.println("          " + AIRLINE + " - TICKET BOOKING");
+        System.out.println("     " + AIRLINE + " - TICKET BOOKING");
         System.out.println("==============================================");
         System.out.println("Flight: " + FLIGHT_NO + " | " + ROUTE);
         System.out.println("Date: " + FLIGHT_DATE + " | Departure: " + DEPARTURE);
